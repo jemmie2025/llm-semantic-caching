@@ -1,0 +1,352 @@
+[
+  {
+    "intent": "docker_restart",
+    "category": "initial",
+    "prompt": "How do I restart a Docker container?",
+    "response": "Use docker restart <container>.",
+    "id": 1
+  },
+  {
+    "intent": "docker_list",
+    "category": "initial",
+    "prompt": "How do I list running Docker containers?",
+    "response": "Use docker ps.",
+    "id": 2
+  },
+  {
+    "intent": "disk_usage",
+    "category": "initial",
+    "prompt": "How do I check Linux disk usage?",
+    "response": "Use df -h.",
+    "id": 3
+  },
+  {
+    "intent": "kubernetes_pods",
+    "category": "initial",
+    "prompt": "How do I list Kubernetes pods?",
+    "response": "Use kubectl get pods.",
+    "id": 4
+  },
+  {
+    "intent": "git_status",
+    "category": "initial",
+    "prompt": "How do I check Git repository status?",
+    "response": "Use git status.",
+    "id": 5
+  },
+  {
+    "intent": "service_status",
+    "category": "initial",
+    "prompt": "How do I check a Linux service status?",
+    "response": "Use systemctl status <service>.",
+    "id": 6
+  },
+  {
+    "intent": "log_tail",
+    "category": "initial",
+    "prompt": "How do I display the last 50 lines of a log file?",
+    "response": "Use tail -n 50 <file>.",
+    "id": 7
+  },
+  {
+    "intent": "ip_address",
+    "category": "initial",
+    "prompt": "How do I check my Linux IP address?",
+    "response": "Use ip addr.",
+    "id": 8
+  },
+  {
+    "intent": "memory_usage",
+    "category": "initial",
+    "prompt": "How do I check Linux memory usage?",
+    "response": "Use free -h.",
+    "id": 9
+  },
+  {
+    "intent": "listening_ports",
+    "category": "initial",
+    "prompt": "How do I check listening ports on Linux?",
+    "response": "Use ss -tuln.",
+    "id": 10
+  },
+  {
+    "intent": "kubernetes_pods",
+    "category": "exact",
+    "prompt": "How do I list Kubernetes pods?",
+    "response": "Use kubectl get pods.",
+    "id": 11
+  },
+  {
+    "intent": "docker_list",
+    "category": "exact",
+    "prompt": "How do I list running Docker containers?",
+    "response": "Use docker ps.",
+    "id": 12
+  },
+  {
+    "intent": "kubernetes_pods",
+    "category": "paraphrase",
+    "prompt": "How can I view pods in Kubernetes?",
+    "response": "Use kubectl get pods.",
+    "id": 13
+  },
+  {
+    "intent": "dns_lookup",
+    "category": "unrelated",
+    "prompt": "How do I query a domain's DNS records?",
+    "response": "Use dig <domain>.",
+    "id": 14
+  },
+  {
+    "intent": "memory_usage",
+    "category": "paraphrase",
+    "prompt": "How can I see available RAM on Linux?",
+    "response": "Use free -h.",
+    "id": 15
+  },
+  {
+    "intent": "memory_usage",
+    "category": "exact",
+    "prompt": "How do I check Linux memory usage?",
+    "response": "Use free -h.",
+    "id": 16
+  },
+  {
+    "intent": "docker_remove",
+    "category": "hard_negative",
+    "prompt": "How do I delete a Docker container?",
+    "response": "Use docker rm <container> after stopping it.",
+    "id": 17
+  },
+  {
+    "intent": "kubernetes_pods",
+    "category": "paraphrase",
+    "prompt": "Which kubectl command displays pods?",
+    "response": "Use kubectl get pods.",
+    "id": 18
+  },
+  {
+    "intent": "docker_list",
+    "category": "paraphrase",
+    "prompt": "How can I see active Docker containers?",
+    "response": "Use docker ps.",
+    "id": 19
+  },
+  {
+    "intent": "kubernetes_delete",
+    "category": "hard_negative",
+    "prompt": "How do I delete a Kubernetes pod?",
+    "response": "Use kubectl delete pod <name>.",
+    "id": 20
+  },
+  {
+    "intent": "ip_address",
+    "category": "exact",
+    "prompt": "How do I check my Linux IP address?",
+    "response": "Use ip addr.",
+    "id": 21
+  },
+  {
+    "intent": "listening_ports",
+    "category": "paraphrase",
+    "prompt": "How can I list listening network sockets?",
+    "response": "Use ss -tuln.",
+    "id": 22
+  },
+  {
+    "intent": "ip_address",
+    "category": "paraphrase",
+    "prompt": "Which Linux command displays interface IP addresses?",
+    "response": "Use ip addr.",
+    "id": 23
+  },
+  {
+    "intent": "log_tail",
+    "category": "exact",
+    "prompt": "How do I display the last 50 lines of a log file?",
+    "response": "Use tail -n 50 <file>.",
+    "id": 24
+  },
+  {
+    "intent": "git_status",
+    "category": "exact",
+    "prompt": "How do I check Git repository status?",
+    "response": "Use git status.",
+    "id": 25
+  },
+  {
+    "intent": "service_restart",
+    "category": "hard_negative",
+    "prompt": "How do I restart a Linux service?",
+    "response": "Use sudo systemctl restart <service>.",
+    "id": 26
+  },
+  {
+    "intent": "ssh_key",
+    "category": "unrelated",
+    "prompt": "How do I generate an SSH key?",
+    "response": "Use ssh-keygen -t ed25519.",
+    "id": 27
+  },
+  {
+    "intent": "memory_usage",
+    "category": "paraphrase",
+    "prompt": "Which command displays used and available memory?",
+    "response": "Use free -h.",
+    "id": 28
+  },
+  {
+    "intent": "git_status",
+    "category": "paraphrase",
+    "prompt": "How can I see the current Git working tree status?",
+    "response": "Use git status.",
+    "id": 29
+  },
+  {
+    "intent": "ip_address",
+    "category": "paraphrase",
+    "prompt": "How can I view IP addresses on Linux?",
+    "response": "Use ip addr.",
+    "id": 30
+  },
+  {
+    "intent": "log_tail",
+    "category": "paraphrase",
+    "prompt": "Which command shows the last 50 log lines?",
+    "response": "Use tail -n 50 <file>.",
+    "id": 31
+  },
+  {
+    "intent": "docker_list_all",
+    "category": "hard_negative",
+    "prompt": "How do I list all Docker containers including stopped ones?",
+    "response": "Use docker ps -a.",
+    "id": 32
+  },
+  {
+    "intent": "checksum",
+    "category": "unrelated",
+    "prompt": "How do I calculate a SHA-256 file checksum?",
+    "response": "Use sha256sum <file>.",
+    "id": 33
+  },
+  {
+    "intent": "listening_ports",
+    "category": "paraphrase",
+    "prompt": "Which Linux command shows listening TCP and UDP ports?",
+    "response": "Use ss -tuln.",
+    "id": 34
+  },
+  {
+    "intent": "log_tail",
+    "category": "paraphrase",
+    "prompt": "How can I read the final 50 lines of a log?",
+    "response": "Use tail -n 50 <file>.",
+    "id": 35
+  },
+  {
+    "intent": "service_status",
+    "category": "paraphrase",
+    "prompt": "How can I see whether a systemd service is running?",
+    "response": "Use systemctl status <service>.",
+    "id": 36
+  },
+  {
+    "intent": "utc_time",
+    "category": "unrelated",
+    "prompt": "How do I display the current UTC time?",
+    "response": "Use date -u.",
+    "id": 37
+  },
+  {
+    "intent": "git_restore",
+    "category": "hard_negative",
+    "prompt": "How do I discard unstaged changes to a Git file?",
+    "response": "Use git restore <file>.",
+    "id": 38
+  },
+  {
+    "intent": "docker_restart",
+    "category": "paraphrase",
+    "prompt": "What command restarts an existing Docker container?",
+    "response": "Use docker restart <container>.",
+    "id": 39
+  },
+  {
+    "intent": "docker_restart",
+    "category": "exact",
+    "prompt": "How do I restart a Docker container?",
+    "response": "Use docker restart <container>.",
+    "id": 40
+  },
+  {
+    "intent": "archive",
+    "category": "unrelated",
+    "prompt": "How do I create a compressed tar archive?",
+    "response": "Use tar -czf archive.tar.gz <directory>.",
+    "id": 41
+  },
+  {
+    "intent": "listening_ports",
+    "category": "exact",
+    "prompt": "How do I check listening ports on Linux?",
+    "response": "Use ss -tuln.",
+    "id": 42
+  },
+  {
+    "intent": "docker_list",
+    "category": "paraphrase",
+    "prompt": "Which command shows currently running containers?",
+    "response": "Use docker ps.",
+    "id": 43
+  },
+  {
+    "intent": "disk_usage",
+    "category": "exact",
+    "prompt": "How do I check Linux disk usage?",
+    "response": "Use df -h.",
+    "id": 44
+  },
+  {
+    "intent": "disk_usage",
+    "category": "paraphrase",
+    "prompt": "Which Linux command displays disk space usage?",
+    "response": "Use df -h.",
+    "id": 45
+  },
+  {
+    "intent": "git_status",
+    "category": "paraphrase",
+    "prompt": "Which Git command shows uncommitted changes?",
+    "response": "Use git status.",
+    "id": 46
+  },
+  {
+    "intent": "service_status",
+    "category": "exact",
+    "prompt": "How do I check a Linux service status?",
+    "response": "Use systemctl status <service>.",
+    "id": 47
+  },
+  {
+    "intent": "service_status",
+    "category": "paraphrase",
+    "prompt": "Which systemctl command displays service status?",
+    "response": "Use systemctl status <service>.",
+    "id": 48
+  },
+  {
+    "intent": "docker_restart",
+    "category": "paraphrase",
+    "prompt": "How can I restart my Docker container?",
+    "response": "Use docker restart <container>.",
+    "id": 49
+  },
+  {
+    "intent": "disk_usage",
+    "category": "paraphrase",
+    "prompt": "How can I check available filesystem space?",
+    "response": "Use df -h.",
+    "id": 50
+  }
+]
