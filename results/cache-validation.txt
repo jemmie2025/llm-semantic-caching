@@ -1,0 +1,6 @@
+None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+[0;93m2026-12-02 11:55:32.923325106 [W:onnxruntime:Default, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+Cache retrieval and TTL assignment: PASS
+Explicit invalidation: PASS
+TTL expiration: PASS
+Cache validation: PASS
