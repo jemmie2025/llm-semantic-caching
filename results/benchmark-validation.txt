@@ -1,0 +1,26 @@
+Threshold 0.80: PASS
+  Break-even latency: 3893.736 ms
+  Estimated monthly cost: $49.00
+  Estimated monthly savings: $1.00
+  Incorrect match:
+    Prompt: How do I check Linux memory usage?
+    Expected: Use free -h.
+    Retrieved: Use df -h.
+  Incorrect match:
+    Prompt: How do I check Linux memory usage?
+    Expected: Use free -h.
+    Retrieved: Use df -h.
+  Incorrect match:
+    Prompt: How do I delete a Docker container?
+    Expected: Use docker rm <container> after stopping it.
+    Retrieved: Use docker restart <container>.
+Threshold 0.85: PASS
+  Break-even latency: 4530.214 ms
+  Estimated monthly cost: $50.00
+  Estimated monthly savings: $0.00
+Threshold 0.90: PASS
+  Break-even latency: 4873.802 ms
+  Estimated monthly cost: $50.00
+  Estimated monthly savings: $0.00
+
+Benchmark evidence validation: PASS

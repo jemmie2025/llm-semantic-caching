@@ -1,0 +1,151 @@
+threshold,id,category,intent,prompt,expected_response,cached_response,hit,correct_hit,lookup_ms,insert_ms,total_ms
+0.8,1,initial,docker_restart,How do I restart a Docker container?,Use docker restart <container>.,,False,False,532.937,655.274,1188.211
+0.8,2,initial,docker_list,How do I list running Docker containers?,Use docker ps.,,False,False,513.736,571.59,1085.326
+0.8,3,initial,disk_usage,How do I check Linux disk usage?,Use df -h.,,False,False,524.934,515.75,1040.684
+0.8,4,initial,kubernetes_pods,How do I list Kubernetes pods?,Use kubectl get pods.,,False,False,515.284,525.475,1040.759
+0.8,5,initial,git_status,How do I check Git repository status?,Use git status.,,False,False,545.655,509.816,1055.471
+0.8,6,initial,service_status,How do I check a Linux service status?,Use systemctl status <service>.,,False,False,536.416,542.213,1078.629
+0.8,7,initial,log_tail,How do I display the last 50 lines of a log file?,Use tail -n 50 <file>.,,False,False,518.519,570.835,1089.354
+0.8,8,initial,ip_address,How do I check my Linux IP address?,Use ip addr.,,False,False,519.303,531.756,1051.058
+0.8,9,initial,memory_usage,How do I check Linux memory usage?,Use free -h.,Use df -h.,True,False,531.143,0.0,531.143
+0.8,10,initial,listening_ports,How do I check listening ports on Linux?,Use ss -tuln.,,False,False,569.52,531.219,1100.738
+0.8,11,exact,kubernetes_pods,How do I list Kubernetes pods?,Use kubectl get pods.,Use kubectl get pods.,True,True,555.192,0.0,555.192
+0.8,12,exact,docker_list,How do I list running Docker containers?,Use docker ps.,Use docker ps.,True,True,549.566,0.0,549.566
+0.8,13,paraphrase,kubernetes_pods,How can I view pods in Kubernetes?,Use kubectl get pods.,,False,False,511.682,627.445,1139.128
+0.8,14,unrelated,dns_lookup,How do I query a domain's DNS records?,Use dig <domain>.,,False,False,532.941,556.316,1089.257
+0.8,15,paraphrase,memory_usage,How can I see available RAM on Linux?,Use free -h.,,False,False,562.842,598.778,1161.62
+0.8,16,exact,memory_usage,How do I check Linux memory usage?,Use free -h.,Use df -h.,True,False,551.98,0.0,551.98
+0.8,17,hard_negative,docker_remove,How do I delete a Docker container?,Use docker rm <container> after stopping it.,Use docker restart <container>.,True,False,561.772,0.0,561.772
+0.8,18,paraphrase,kubernetes_pods,Which kubectl command displays pods?,Use kubectl get pods.,,False,False,548.24,577.316,1125.556
+0.8,19,paraphrase,docker_list,How can I see active Docker containers?,Use docker ps.,Use docker ps.,True,True,548.731,0.0,548.731
+0.8,20,hard_negative,kubernetes_delete,How do I delete a Kubernetes pod?,Use kubectl delete pod <name>.,,False,False,551.484,525.753,1077.237
+0.8,21,exact,ip_address,How do I check my Linux IP address?,Use ip addr.,Use ip addr.,True,True,566.266,0.0,566.266
+0.8,22,paraphrase,listening_ports,How can I list listening network sockets?,Use ss -tuln.,,False,False,556.966,582.602,1139.568
+0.8,23,paraphrase,ip_address,Which Linux command displays interface IP addresses?,Use ip addr.,,False,False,789.686,572.439,1362.124
+0.8,24,exact,log_tail,How do I display the last 50 lines of a log file?,Use tail -n 50 <file>.,Use tail -n 50 <file>.,True,True,542.076,0.0,542.076
+0.8,25,exact,git_status,How do I check Git repository status?,Use git status.,Use git status.,True,True,577.554,0.0,577.554
+0.8,26,hard_negative,service_restart,How do I restart a Linux service?,Use sudo systemctl restart <service>.,,False,False,524.313,558.281,1082.594
+0.8,27,unrelated,ssh_key,How do I generate an SSH key?,Use ssh-keygen -t ed25519.,,False,False,529.824,583.098,1112.922
+0.8,28,paraphrase,memory_usage,Which command displays used and available memory?,Use free -h.,,False,False,554.947,632.831,1187.778
+0.8,29,paraphrase,git_status,How can I see the current Git working tree status?,Use git status.,,False,False,499.628,530.202,1029.83
+0.8,30,paraphrase,ip_address,How can I view IP addresses on Linux?,Use ip addr.,,False,False,548.295,592.422,1140.718
+0.8,31,paraphrase,log_tail,Which command shows the last 50 log lines?,Use tail -n 50 <file>.,,False,False,520.409,538.926,1059.334
+0.8,32,hard_negative,docker_list_all,How do I list all Docker containers including stopped ones?,Use docker ps -a.,,False,False,519.154,537.99,1057.144
+0.8,33,unrelated,checksum,How do I calculate a SHA-256 file checksum?,Use sha256sum <file>.,,False,False,519.655,524.317,1043.972
+0.8,34,paraphrase,listening_ports,Which Linux command shows listening TCP and UDP ports?,Use ss -tuln.,,False,False,515.032,551.834,1066.866
+0.8,35,paraphrase,log_tail,How can I read the final 50 lines of a log?,Use tail -n 50 <file>.,,False,False,516.193,524.214,1040.406
+0.8,36,paraphrase,service_status,How can I see whether a systemd service is running?,Use systemctl status <service>.,,False,False,530.587,540.149,1070.736
+0.8,37,unrelated,utc_time,How do I display the current UTC time?,Use date -u.,,False,False,525.413,563.115,1088.528
+0.8,38,hard_negative,git_restore,How do I discard unstaged changes to a Git file?,Use git restore <file>.,,False,False,514.125,535.617,1049.742
+0.8,39,paraphrase,docker_restart,What command restarts an existing Docker container?,Use docker restart <container>.,Use docker restart <container>.,True,True,518.328,0.0,518.328
+0.8,40,exact,docker_restart,How do I restart a Docker container?,Use docker restart <container>.,Use docker restart <container>.,True,True,562.946,0.0,562.946
+0.8,41,unrelated,archive,How do I create a compressed tar archive?,Use tar -czf archive.tar.gz <directory>.,,False,False,559.794,609.422,1169.216
+0.8,42,exact,listening_ports,How do I check listening ports on Linux?,Use ss -tuln.,Use ss -tuln.,True,True,566.235,0.0,566.235
+0.8,43,paraphrase,docker_list,Which command shows currently running containers?,Use docker ps.,,False,False,546.839,587.312,1134.151
+0.8,44,exact,disk_usage,How do I check Linux disk usage?,Use df -h.,Use df -h.,True,True,545.566,0.0,545.566
+0.8,45,paraphrase,disk_usage,Which Linux command displays disk space usage?,Use df -h.,,False,False,508.19,535.977,1044.167
+0.8,46,paraphrase,git_status,Which Git command shows uncommitted changes?,Use git status.,,False,False,506.168,558.234,1064.402
+0.8,47,exact,service_status,How do I check a Linux service status?,Use systemctl status <service>.,Use systemctl status <service>.,True,True,519.238,0.0,519.238
+0.8,48,paraphrase,service_status,Which systemctl command displays service status?,Use systemctl status <service>.,,False,False,521.447,562.278,1083.725
+0.8,49,paraphrase,docker_restart,How can I restart my Docker container?,Use docker restart <container>.,Use docker restart <container>.,True,True,580.953,0.0,580.953
+0.8,50,paraphrase,disk_usage,How can I check available filesystem space?,Use df -h.,,False,False,507.845,588.485,1096.33
+0.85,1,initial,docker_restart,How do I restart a Docker container?,Use docker restart <container>.,,False,False,489.369,550.24,1039.609
+0.85,2,initial,docker_list,How do I list running Docker containers?,Use docker ps.,,False,False,551.989,522.816,1074.805
+0.85,3,initial,disk_usage,How do I check Linux disk usage?,Use df -h.,,False,False,534.489,517.035,1051.524
+0.85,4,initial,kubernetes_pods,How do I list Kubernetes pods?,Use kubectl get pods.,,False,False,511.343,553.935,1065.278
+0.85,5,initial,git_status,How do I check Git repository status?,Use git status.,,False,False,554.408,596.306,1150.713
+0.85,6,initial,service_status,How do I check a Linux service status?,Use systemctl status <service>.,,False,False,560.743,568.843,1129.586
+0.85,7,initial,log_tail,How do I display the last 50 lines of a log file?,Use tail -n 50 <file>.,,False,False,637.792,515.502,1153.295
+0.85,8,initial,ip_address,How do I check my Linux IP address?,Use ip addr.,,False,False,562.458,649.88,1212.337
+0.85,9,initial,memory_usage,How do I check Linux memory usage?,Use free -h.,,False,False,523.716,520.711,1044.427
+0.85,10,initial,listening_ports,How do I check listening ports on Linux?,Use ss -tuln.,,False,False,515.523,537.53,1053.053
+0.85,11,exact,kubernetes_pods,How do I list Kubernetes pods?,Use kubectl get pods.,Use kubectl get pods.,True,True,540.705,0.0,540.705
+0.85,12,exact,docker_list,How do I list running Docker containers?,Use docker ps.,Use docker ps.,True,True,555.664,0.0,555.664
+0.85,13,paraphrase,kubernetes_pods,How can I view pods in Kubernetes?,Use kubectl get pods.,,False,False,513.739,540.367,1054.106
+0.85,14,unrelated,dns_lookup,How do I query a domain's DNS records?,Use dig <domain>.,,False,False,559.171,527.68,1086.851
+0.85,15,paraphrase,memory_usage,How can I see available RAM on Linux?,Use free -h.,,False,False,520.89,509.783,1030.673
+0.85,16,exact,memory_usage,How do I check Linux memory usage?,Use free -h.,Use free -h.,True,True,517.555,0.0,517.555
+0.85,17,hard_negative,docker_remove,How do I delete a Docker container?,Use docker rm <container> after stopping it.,,False,False,506.887,531.644,1038.53
+0.85,18,paraphrase,kubernetes_pods,Which kubectl command displays pods?,Use kubectl get pods.,,False,False,506.277,543.191,1049.468
+0.85,19,paraphrase,docker_list,How can I see active Docker containers?,Use docker ps.,,False,False,590.571,526.4,1116.971
+0.85,20,hard_negative,kubernetes_delete,How do I delete a Kubernetes pod?,Use kubectl delete pod <name>.,,False,False,539.385,528.127,1067.512
+0.85,21,exact,ip_address,How do I check my Linux IP address?,Use ip addr.,Use ip addr.,True,True,517.193,0.0,517.193
+0.85,22,paraphrase,listening_ports,How can I list listening network sockets?,Use ss -tuln.,,False,False,549.144,618.904,1168.048
+0.85,23,paraphrase,ip_address,Which Linux command displays interface IP addresses?,Use ip addr.,,False,False,514.188,579.921,1094.109
+0.85,24,exact,log_tail,How do I display the last 50 lines of a log file?,Use tail -n 50 <file>.,Use tail -n 50 <file>.,True,True,572.796,0.0,572.796
+0.85,25,exact,git_status,How do I check Git repository status?,Use git status.,Use git status.,True,True,619.877,0.0,619.877
+0.85,26,hard_negative,service_restart,How do I restart a Linux service?,Use sudo systemctl restart <service>.,,False,False,637.927,549.894,1187.821
+0.85,27,unrelated,ssh_key,How do I generate an SSH key?,Use ssh-keygen -t ed25519.,,False,False,539.754,549.814,1089.568
+0.85,28,paraphrase,memory_usage,Which command displays used and available memory?,Use free -h.,,False,False,593.337,713.802,1307.139
+0.85,29,paraphrase,git_status,How can I see the current Git working tree status?,Use git status.,,False,False,516.286,572.514,1088.8
+0.85,30,paraphrase,ip_address,How can I view IP addresses on Linux?,Use ip addr.,,False,False,590.192,651.696,1241.888
+0.85,31,paraphrase,log_tail,Which command shows the last 50 log lines?,Use tail -n 50 <file>.,,False,False,564.648,553.418,1118.066
+0.85,32,hard_negative,docker_list_all,How do I list all Docker containers including stopped ones?,Use docker ps -a.,,False,False,594.032,551.627,1145.659
+0.85,33,unrelated,checksum,How do I calculate a SHA-256 file checksum?,Use sha256sum <file>.,,False,False,524.578,537.26,1061.838
+0.85,34,paraphrase,listening_ports,Which Linux command shows listening TCP and UDP ports?,Use ss -tuln.,,False,False,525.04,623.103,1148.144
+0.85,35,paraphrase,log_tail,How can I read the final 50 lines of a log?,Use tail -n 50 <file>.,,False,False,595.054,607.558,1202.612
+0.85,36,paraphrase,service_status,How can I see whether a systemd service is running?,Use systemctl status <service>.,,False,False,547.845,543.979,1091.824
+0.85,37,unrelated,utc_time,How do I display the current UTC time?,Use date -u.,,False,False,524.935,601.172,1126.107
+0.85,38,hard_negative,git_restore,How do I discard unstaged changes to a Git file?,Use git restore <file>.,,False,False,518.745,587.64,1106.385
+0.85,39,paraphrase,docker_restart,What command restarts an existing Docker container?,Use docker restart <container>.,,False,False,563.961,560.999,1124.96
+0.85,40,exact,docker_restart,How do I restart a Docker container?,Use docker restart <container>.,Use docker restart <container>.,True,True,521.281,0.0,521.281
+0.85,41,unrelated,archive,How do I create a compressed tar archive?,Use tar -czf archive.tar.gz <directory>.,,False,False,580.526,546.372,1126.898
+0.85,42,exact,listening_ports,How do I check listening ports on Linux?,Use ss -tuln.,Use ss -tuln.,True,True,593.645,0.0,593.645
+0.85,43,paraphrase,docker_list,Which command shows currently running containers?,Use docker ps.,,False,False,574.716,635.329,1210.045
+0.85,44,exact,disk_usage,How do I check Linux disk usage?,Use df -h.,Use df -h.,True,True,519.357,0.0,519.357
+0.85,45,paraphrase,disk_usage,Which Linux command displays disk space usage?,Use df -h.,,False,False,589.749,606.732,1196.481
+0.85,46,paraphrase,git_status,Which Git command shows uncommitted changes?,Use git status.,,False,False,535.679,574.087,1109.766
+0.85,47,exact,service_status,How do I check a Linux service status?,Use systemctl status <service>.,Use systemctl status <service>.,True,True,598.791,0.0,598.791
+0.85,48,paraphrase,service_status,Which systemctl command displays service status?,Use systemctl status <service>.,,False,False,733.362,569.789,1303.151
+0.85,49,paraphrase,docker_restart,How can I restart my Docker container?,Use docker restart <container>.,Use docker restart <container>.,True,True,545.061,0.0,545.061
+0.85,50,paraphrase,disk_usage,How can I check available filesystem space?,Use df -h.,,False,False,526.4,535.983,1062.383
+0.9,1,initial,docker_restart,How do I restart a Docker container?,Use docker restart <container>.,,False,False,830.058,1163.734,1993.792
+0.9,2,initial,docker_list,How do I list running Docker containers?,Use docker ps.,,False,False,712.125,606.891,1319.016
+0.9,3,initial,disk_usage,How do I check Linux disk usage?,Use df -h.,,False,False,538.688,568.035,1106.723
+0.9,4,initial,kubernetes_pods,How do I list Kubernetes pods?,Use kubectl get pods.,,False,False,524.828,529.835,1054.663
+0.9,5,initial,git_status,How do I check Git repository status?,Use git status.,,False,False,536.542,538.059,1074.601
+0.9,6,initial,service_status,How do I check a Linux service status?,Use systemctl status <service>.,,False,False,539.026,550.424,1089.45
+0.9,7,initial,log_tail,How do I display the last 50 lines of a log file?,Use tail -n 50 <file>.,,False,False,824.075,577.131,1401.207
+0.9,8,initial,ip_address,How do I check my Linux IP address?,Use ip addr.,,False,False,624.33,546.939,1171.269
+0.9,9,initial,memory_usage,How do I check Linux memory usage?,Use free -h.,,False,False,530.796,538.038,1068.834
+0.9,10,initial,listening_ports,How do I check listening ports on Linux?,Use ss -tuln.,,False,False,585.86,562.96,1148.82
+0.9,11,exact,kubernetes_pods,How do I list Kubernetes pods?,Use kubectl get pods.,Use kubectl get pods.,True,True,532.883,0.0,532.883
+0.9,12,exact,docker_list,How do I list running Docker containers?,Use docker ps.,Use docker ps.,True,True,545.742,0.0,545.742
+0.9,13,paraphrase,kubernetes_pods,How can I view pods in Kubernetes?,Use kubectl get pods.,,False,False,569.272,563.439,1132.71
+0.9,14,unrelated,dns_lookup,How do I query a domain's DNS records?,Use dig <domain>.,,False,False,529.418,516.988,1046.406
+0.9,15,paraphrase,memory_usage,How can I see available RAM on Linux?,Use free -h.,,False,False,526.645,538.096,1064.74
+0.9,16,exact,memory_usage,How do I check Linux memory usage?,Use free -h.,Use free -h.,True,True,541.648,0.0,541.648
+0.9,17,hard_negative,docker_remove,How do I delete a Docker container?,Use docker rm <container> after stopping it.,,False,False,522.086,574.12,1096.206
+0.9,18,paraphrase,kubernetes_pods,Which kubectl command displays pods?,Use kubectl get pods.,,False,False,598.034,556.897,1154.931
+0.9,19,paraphrase,docker_list,How can I see active Docker containers?,Use docker ps.,,False,False,507.498,517.382,1024.88
+0.9,20,hard_negative,kubernetes_delete,How do I delete a Kubernetes pod?,Use kubectl delete pod <name>.,,False,False,638.344,534.721,1173.064
+0.9,21,exact,ip_address,How do I check my Linux IP address?,Use ip addr.,Use ip addr.,True,True,534.724,0.0,534.724
+0.9,22,paraphrase,listening_ports,How can I list listening network sockets?,Use ss -tuln.,,False,False,574.059,527.271,1101.33
+0.9,23,paraphrase,ip_address,Which Linux command displays interface IP addresses?,Use ip addr.,,False,False,539.571,533.282,1072.853
+0.9,24,exact,log_tail,How do I display the last 50 lines of a log file?,Use tail -n 50 <file>.,Use tail -n 50 <file>.,True,True,539.222,0.0,539.222
+0.9,25,exact,git_status,How do I check Git repository status?,Use git status.,Use git status.,True,True,536.817,0.0,536.817
+0.9,26,hard_negative,service_restart,How do I restart a Linux service?,Use sudo systemctl restart <service>.,,False,False,532.045,544.955,1077.0
+0.9,27,unrelated,ssh_key,How do I generate an SSH key?,Use ssh-keygen -t ed25519.,,False,False,592.41,539.717,1132.127
+0.9,28,paraphrase,memory_usage,Which command displays used and available memory?,Use free -h.,,False,False,504.011,684.973,1188.984
+0.9,29,paraphrase,git_status,How can I see the current Git working tree status?,Use git status.,,False,False,618.28,611.786,1230.066
+0.9,30,paraphrase,ip_address,How can I view IP addresses on Linux?,Use ip addr.,,False,False,526.575,550.438,1077.013
+0.9,31,paraphrase,log_tail,Which command shows the last 50 log lines?,Use tail -n 50 <file>.,,False,False,530.85,678.474,1209.324
+0.9,32,hard_negative,docker_list_all,How do I list all Docker containers including stopped ones?,Use docker ps -a.,,False,False,650.043,537.196,1187.238
+0.9,33,unrelated,checksum,How do I calculate a SHA-256 file checksum?,Use sha256sum <file>.,,False,False,525.019,537.372,1062.391
+0.9,34,paraphrase,listening_ports,Which Linux command shows listening TCP and UDP ports?,Use ss -tuln.,,False,False,532.927,539.645,1072.573
+0.9,35,paraphrase,log_tail,How can I read the final 50 lines of a log?,Use tail -n 50 <file>.,,False,False,580.892,560.416,1141.307
+0.9,36,paraphrase,service_status,How can I see whether a systemd service is running?,Use systemctl status <service>.,,False,False,575.959,575.162,1151.121
+0.9,37,unrelated,utc_time,How do I display the current UTC time?,Use date -u.,,False,False,789.472,626.051,1415.523
+0.9,38,hard_negative,git_restore,How do I discard unstaged changes to a Git file?,Use git restore <file>.,,False,False,652.717,607.845,1260.562
+0.9,39,paraphrase,docker_restart,What command restarts an existing Docker container?,Use docker restart <container>.,,False,False,693.571,902.854,1596.425
+0.9,40,exact,docker_restart,How do I restart a Docker container?,Use docker restart <container>.,Use docker restart <container>.,True,True,734.58,0.0,734.58
+0.9,41,unrelated,archive,How do I create a compressed tar archive?,Use tar -czf archive.tar.gz <directory>.,,False,False,666.281,665.006,1331.287
+0.9,42,exact,listening_ports,How do I check listening ports on Linux?,Use ss -tuln.,Use ss -tuln.,True,True,860.243,0.0,860.243
+0.9,43,paraphrase,docker_list,Which command shows currently running containers?,Use docker ps.,,False,False,697.632,652.633,1350.265
+0.9,44,exact,disk_usage,How do I check Linux disk usage?,Use df -h.,Use df -h.,True,True,579.559,0.0,579.559
+0.9,45,paraphrase,disk_usage,Which Linux command displays disk space usage?,Use df -h.,,False,False,599.878,893.634,1493.512
+0.9,46,paraphrase,git_status,Which Git command shows uncommitted changes?,Use git status.,,False,False,636.901,611.55,1248.451
+0.9,47,exact,service_status,How do I check a Linux service status?,Use systemctl status <service>.,Use systemctl status <service>.,True,True,622.084,0.0,622.084
+0.9,48,paraphrase,service_status,Which systemctl command displays service status?,Use systemctl status <service>.,,False,False,607.552,613.665,1221.217
+0.9,49,paraphrase,docker_restart,How can I restart my Docker container?,Use docker restart <container>.,Use docker restart <container>.,True,True,573.801,0.0,573.801
+0.9,50,paraphrase,disk_usage,How can I check available filesystem space?,Use df -h.,,False,False,570.403,698.236,1268.639
